@@ -1,4 +1,5 @@
 # BME Data Science: Final Exam Review
+Helpful shortform content: https://www.instagram.com/datasciencebrain/?hl=en
 
 ## Contents
 
